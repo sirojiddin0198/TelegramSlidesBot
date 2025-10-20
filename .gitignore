@@ -1,0 +1,6 @@
+appsettings.Secrets.json
+bin/
+obj/
+.vs/
+*.user
+*.suo
